@@ -28,15 +28,15 @@
   .line { display:flex; align-items:center; gap:9px; min-height:24px; font-size:clamp(15px,4vw,18px); line-height:1.2; font-weight:700; letter-spacing:0; white-space:nowrap; }
   .line + .line { margin-top:2px; }
   .dot { color:inherit; font-size:1.05em; width:22px; text-align:center; flex:0 0 22px; }
-  .dot.live { display:inline-block; width:11px; height:11px; flex:0 0 11px; margin:0 5.5px; padding:0; border-radius:50%; background:#e52435; font-size:0; line-height:0; }
-  @media (max-width:520px) { .panel { padding:9px 13px; max-width:94vw; } .line { font-size:clamp(15px,4.1vw,18px); min-height:24px; gap:8px; } .dot { width:22px; flex-basis:22px; } .dot.live { width:11px; height:11px; flex-basis:11px; margin:0 5.5px; } }
+  .dot.live { display:inline-flex; align-items:center; justify-content:center; width:22px; height:24px; flex:0 0 22px; margin:0; padding:0; background:none; border:0; border-radius:0; font-size:1em; line-height:1; }
+  @media (max-width:520px) { .panel { padding:9px 13px; max-width:94vw; } .line { font-size:clamp(15px,4.1vw,18px); min-height:24px; gap:8px; } .dot { width:22px; flex-basis:22px; } .dot.live { width:22px; height:24px; flex-basis:22px; margin:0; } }
   @media (prefers-reduced-motion: reduce) { .panel { transition:none; } }
 </style>
 </head>
 <body>
 <div class="stage">
   <section class="panel" id="panel" aria-label="Поддержка канала">
-    <div class="line"><span class="dot live">●</span><span>Живой эфир из Хургады</span></div>
+    <div class="line"><span class="dot live">🔴</span><span>Живой эфир из Хургады</span></div>
     <div class="line"><span class="dot">✅</span><span>Подпишись — будь с нами</span></div>
     <div class="line"><span class="dot">👍</span><span>Поставь лайк — помоги расти</span></div>
     <div class="line"><span class="dot">❤️</span><span>Донат — лучшая поддержка</span></div>
